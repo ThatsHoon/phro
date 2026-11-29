@@ -41,10 +41,10 @@
       "description": "Collect the AI and IT terms you meet while working with Claude into a desktop pane, each with a short meaning and the sentence it came from. It can connect to workphro (work.phro.net), a separate web service for studying them.",
       "source": {
         "source": "url",
-        "url": "https://github.com/ThatsHoon/phro-learn.git"
+        "url": "https://github.com/ThatsHoon/work-phro-plugin.git"
       },
       "category": "productivity",
-      "homepage": "https://github.com/ThatsHoon/phro-learn"
+      "homepage": "https://github.com/ThatsHoon/work-phro-plugin"
     },
     {
       "name": "phro-project",
