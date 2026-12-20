@@ -37,11 +37,22 @@
       "homepage": "https://github.com/ThatsHoon/phro-interactive-demo"
     },
     {
-      "name": "phro-learn",
+      "name": "work-phro",
       "description": "Collect the AI and IT terms you meet while working with Claude into a desktop pane, each with a short meaning and the sentence it came from. It can connect to workphro (work.phro.net), a separate web service for studying them.",
       "source": {
         "source": "url",
         "url": "https://github.com/ThatsHoon/work-phro-plugin.git"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/ThatsHoon/work-phro-plugin"
+    },
+    {
+      "name": "phro-learn",
+      "description": "Old name of work-phro, kept at 0.20.0 so existing installs keep loading. Move to the new name: claude plugin uninstall phro-learn@phro && claude plugin install work-phro@phro",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ThatsHoon/work-phro-plugin.git",
+        "sha": "a1af44c3814c706ff396e13c39c718d8c889d16f"
       },
       "category": "productivity",
       "homepage": "https://github.com/ThatsHoon/work-phro-plugin"
